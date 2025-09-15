@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .body {
+            background-color: black;
+        }
+
+        ul {
+            border: 1px solid;
+            padding-left: 20px;
+            margin-left: 15px;
+            flex-direction: row;
+            width: 950px;
+            height: 100px;
+            background-color: white;
+        }
+
+        li {
+            list-style-type: none;
+            border-bottom: 1px solid;
+            padding: 5px;
+            margin: 5px;
+        }
+
+        span {
+            background-color: red;
+            color: white;
+            display: inline;
+        }
+
+        .three {
+            border-radius: 100px;
+            background-color: black;
+            color: white;
+            float: right;
+            padding: 2px;
+            margin-top: -5px;
+        }
+
+        h3 {
+            text-align: center;
+            color: white;
+        }
+
+        h4 {
+            text-align: center;
+            color: white;
+        }
+
+        .ul-holder {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+        }
+
+        .sectoin-cont {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            padding-top: 20px;
+            color: black;
+            margin-left: 5px;
+        }
+
+        .item {
+            border: 1px solid;
+            margin: 10px;
+            width: 200px;
+            background-color: white;
+        }
+
+        .item2 {
+            border: 1px solid;
+            margin: 10px;
+            width: 200px;
+            background-color: white;
+            height: 350px;
+        }
+
+        .item3 {
+            border: 1px solid;
+            margin: 10px;
+            width: 200px;
+            background-color: white;
+            height: 350px;
+        }
+
+        .h33 {
+            color: black;
+            text-align: left;
+            margin-left: 3px;
+
+        }
+
+        .img1 {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        a {
+            border: 10px;
+            background-color: black;
+            color: white;
+            display: inline;
+            text-decoration: none;
+            padding: -5px;
+            margin: 7px;
+
+        }
+
+        .img1:hover {
+            opacity: 0.7;
+            background-color: black;
+        }
+
+        .head {
+            text-align: center;
+            color: black;
+        }
+
+        .bj {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .bj2 {
+            margin-left: 250px;
+        }
+
+        button {
+            margin-left: 305px;
+        }
+        .imgg
+        {
+            height: 200px;
+            width: 1500px;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="body">
+        <section class="container-1">
+
+            <h3>Tour Dates</h3>
+            <h4>Remember to book your tickets!</h4>
+
+            <div class="ul-holder">
+                <ul>
+                    <li>
+                        September <span>Sold Out</span>
+                    </li>
+                    <li>
+                        October <span>Sold Out</span>
+                    </li>
+                    <li>
+                        November <span class="three">3</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="sectoin-cont">
+            <div class="item">
+                <img class="img1" src="oop1.jpeg">
+                <h3 class="h33">New York</h3>
+                <h5>Fri 27th Nov 2016</h5>
+                <p>Lorem ipsum dolor sit amet consectetur Quod, animi!</p>
+                <div class="button">
+                    <a href="#">Buy Tickets</a>
+                </div>
+            </div>
+
+            <div class="item2">
+                <img class="img1" src="oop2.jpeg">
+                <h3 class="h33">Paris</h3>
+                <h5>Sat 28 Nov 2018</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                <div class="button">
+                    <a href="#">Buy Tickets</a>
+                </div>
+            </div>
+
+            <div class="item3">
+                <img class="img1" src="oop3.jpeg">
+                <h3 class="h33">San Francisco</h3>
+                <h5>Sun 29th Nov 2016</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                <div class="button">
+                    <a href="#">Buy Tickets</a>
+                </div>
+            </div>
+
+        </section>
+    </div>
+    <br><br>
+
+
+    <section>
+
+        <h3 class="head">CONTACT</h3>
+        <h4 class="head">Fan? Drop a note!</h4>
+
+    </section>
+
+    <br>
+    <section class="bj">
+        <div class="bj1">
+            <p>Chicago, US</p>
+            <p>Phone: +00 151515</p>
+            <p>Email: mail@mail.com</p>
+        </div>
+
+        <div class="bj2">
+            <input type="text" placeholder="NAME">
+            <input type="email" placeholder="EMAIL">
+            <br><br>
+            <input type="text" placeholder="MESSAGE">
+            <br><br>
+            <button>SEND</button>
+        </div>
+    </section>
+    <br><br><br>
+    
+        <img class="imgg" src="satimg.png">
+    
+
+</body>
+
+</html>
